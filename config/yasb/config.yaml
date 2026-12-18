@@ -1,0 +1,92 @@
+watch_stylesheet: false
+watch_config: false
+debug: false
+update_check: false
+show_systray: false
+bars:
+  apprentice_top:
+    enabled: true
+    screens: ["*"]
+    class_name: apprentice-top
+    context_menu: true
+    alignment: {position: "top", align: "center"}
+    dimensions: {width: "100%", height: 22}
+    padding: {top: 0, bottom: 0, left: 0, right: 0}
+    animation: {enabled: false, duration: 0}
+    blur_effect: {enabled: false}
+    window_flags: {always_on_top: true, windows_app_bar: true, hide_on_fullscreen: true, auto_hide: false}
+    widgets:
+      left: ["tools"]
+      center: []
+      right: ["cpu", "memory", "network", "clock"]
+widgets:
+  tools:
+    type: "yasb.home.HomeWidget"
+    options:
+      label: "apprentice"
+      power_menu: false
+      system_menu: false
+      blur: false
+      round_corners: false
+      border_color: "None"
+      alignment: "left"
+      direction: "down"
+      offset_top: 8
+      container_padding: {top: 0, left: 8, bottom: 0, right: 8}
+      animation: {enabled: false, duration: 0}
+      callbacks: {on_left: "toggle_menu"}
+      menu_list:
+        - title: "Task Manager"
+          command: 'taskmgr.exe'
+          shell: false
+          show_window: true
+        - title: "Settings"
+          command: 'explorer.exe'
+          args: ["ms-settings:"]
+          shell: false
+          show_window: true
+  cpu:
+    type: "yasb.cpu.CpuWidget"
+    options:
+      label: "CPU {info[percent][total]}%"
+      label_alt: "CPU {info[percent][total]}%"
+      update_interval: 5000
+      histogram_num_columns: 0
+      animation: {enabled: false, duration: 0}
+      container_padding: {top: 0, left: 6, bottom: 0, right: 6}
+      callbacks: {on_left: "do_nothing", on_middle: "do_nothing", on_right: "do_nothing"}
+  memory:
+    type: "yasb.memory.MemoryWidget"
+    options:
+      label: "RAM {virtual_mem_percent}%"
+      label_alt: "RAM {virtual_mem_percent}%"
+      update_interval: 5000
+      animation: {enabled: false, duration: 0}
+      container_padding: {top: 0, left: 6, bottom: 0, right: 6}
+      callbacks: {on_left: "do_nothing", on_middle: "do_nothing", on_right: "do_nothing"}
+  network:
+    type: "yasb.wifi.WifiWidget"
+    options:
+      label: "{wifi_icon}"
+      label_alt: "{wifi_icon}"
+      wifi_icons: ["Sem sinal", "Wi-Fi", "Wi-Fi", "Wi-Fi", "Wi-Fi"]
+      ethernet_label: "{wifi_icon}"
+      ethernet_label_alt: "{wifi_icon}"
+      ethernet_icon: "Cabo"
+      hide_if_ethernet: false
+      get_exact_wifi_strength: false
+      update_interval: 5000
+      container_padding: {top: 0, left: 3, bottom: 0, right: 3}
+      animation: {enabled: false, duration: 0}
+      callbacks: {on_left: "do_nothing", on_middle: "do_nothing", on_right: "do_nothing"}
+  clock:
+    type: "yasb.clock.ClockWidget"
+    options:
+      label: "{%H:%M}"
+      label_alt: "{%H:%M}"
+      locale: "en-US"
+      tooltip: false
+      update_interval: 1000
+      container_padding: {top: 0, left: 3, bottom: 0, right: 24}
+      animation: {enabled: false, duration: 0}
+      callbacks: {on_left: "do_nothing", on_middle: "do_nothing", on_right: "do_nothing"}

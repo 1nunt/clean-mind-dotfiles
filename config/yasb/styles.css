@@ -1,0 +1,16 @@
+* { font-family: "Consolas"; font-size: 12px; color: #BCBCBC; }
+.apprentice-top { background-color: #262626; border: 0; border-bottom: 1px solid #101010; border-radius: 0; margin: 0; padding: 0; }
+.clock-widget .label { color: #BCBCBC; }
+.cpu-widget .label { color: #87AF87; }
+.memory-widget .label { color: #8787AF; }
+.wifi-widget .label { color: #5FAFAF; }
+.home-widget .label { color: #87AFD7; }
+.home-widget:hover .label { color: #BCBCBC; }
+.home-menu { background-color: #262626; border: 1px solid #101010; border-radius: 0; }
+.home-menu .menu-item { background-color: #262626; color: #BCBCBC; padding: 8px 12px; }
+.home-menu .menu-item:hover { background-color: #384754; color: #E4E4E4; }
+QMenu[class="context-menu"], QMenu[class="context-menu submenu"] { background-color: #262626; color: #BCBCBC; border: 1px solid #101010; border-radius: 0; padding: 3px; }
+QMenu[class="context-menu"]::item, QMenu[class="context-menu submenu"]::item { background-color: #262626; color: #BCBCBC; border: 0; border-radius: 0; padding: 4px 10px; }
+QMenu[class="context-menu"]::item:selected, QMenu[class="context-menu submenu"]::item:selected { background-color: #384754; color: #E4E4E4; }
+QMenu[class="context-menu"]::item:disabled, QMenu[class="context-menu submenu"]::item:disabled { color: #6C6C6C; }
+QMenu[class="context-menu"]::separator, QMenu[class="context-menu submenu"]::separator { height: 1px; background: #444444; margin: 3px 8px; }

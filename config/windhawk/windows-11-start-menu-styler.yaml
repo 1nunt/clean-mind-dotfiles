@@ -1,0 +1,30 @@
+theme: ''
+disableNewStartMenuLayout: ''
+webContentCustomJs: ''
+styleConstants:
+  - ''
+themeResourceVariables:
+  - ''
+controlStyles:
+  - target: 'Border#AcrylicBorder'
+    styles:
+      - 'Background=#FF262626'
+      - 'BorderBrush=#FF101010'
+      - 'BorderThickness=1'
+      - 'CornerRadius=0'
+  - target: 'Border#AcrylicOverlay'
+    styles:
+      - 'Visibility=Collapsed'
+  - target: 'Border#StartDropShadow, Border#RootGridDropShadow, Border#DropShadow'
+    styles:
+      - 'Visibility=Collapsed'
+  - target: 'StartDocked.SearchBoxToggleButton > Grid > Border#BorderElement'
+    styles:
+      - 'Background=#FF1C1C1C'
+      - 'BorderBrush=#FF101010'
+      - 'BorderThickness=1'
+      - 'CornerRadius=0'
+webContentStyles:
+  - target: ''
+    styles:
+      - ''

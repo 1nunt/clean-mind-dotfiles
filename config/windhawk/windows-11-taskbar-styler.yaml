@@ -1,0 +1,55 @@
+theme: ''
+clickThroughTaskbar: 0
+xamlDiagnosticsHandling: 'alert'
+styleConstants:
+  - ''
+themeResourceVariables:
+  - ''
+controlStyles:
+  - target: 'Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill'
+    styles:
+      - 'Fill=#FF262626'
+  - target: 'Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundStroke'
+    styles:
+      - 'Fill=#FF101010'
+      - 'Height=1'
+  - target: 'Taskbar.TaskListLabeledButtonPanel@RunningIndicatorStates > Rectangle#RunningIndicator, Grid#IconPanel@RunningIndicatorStates > Rectangle#RunningIndicator'
+    styles:
+      - 'Fill=#FF6C6C6C'
+      - 'Fill@ActiveRunningIndicator=#FF87AFD7'
+      - 'Height=2'
+      - 'RadiusX=0'
+      - 'RadiusY=0'
+      - 'Width@ActiveRunningIndicator=19'
+  - target: 'Taskbar.TaskListLabeledButtonPanel@RunningIndicatorStates > Border#BackgroundElement, Grid#IconPanel@RunningIndicatorStates > Border#BackgroundElement'
+    styles:
+      - 'Background@ActiveRunningIndicator=#FF303030'
+      - 'CornerRadius=0'
+      - 'BorderThickness=0'
+  - target: 'TextBlock#TimeInnerTextBlock'
+    styles:
+      - 'Foreground=#FFBCBCBC'
+      - 'FontFamily=Consolas'
+      - 'FontSize=13'
+  - target: 'TextBlock#DateInnerTextBlock'
+    styles:
+      - 'Foreground=#FF929292'
+      - 'FontFamily=Consolas'
+      - 'FontSize=11'
+  - target: 'Taskbar.TaskListButtonPanel > Border#BackgroundElement, Taskbar.TaskListButtonPanel > Grid > Border#BackgroundElement'
+    styles:
+      - 'CornerRadius=0'
+  - target: 'SystemTray.OmniButton > Grid@CommonStates > Border#BackgroundBorder'
+    styles:
+      - 'Background@PointerOver=#FF384754'
+      - 'Background@Pressed=#FF303030'
+      - 'CornerRadius=0'
+  - target: 'SystemTray.NotifyIconView > Grid#ContainerGrid@ > Border#BackgroundBorder, SystemTray.IconView > Grid#ContainerGrid@ > Border#BackgroundBorder, SystemTray.ChevronIconView > Grid#ContainerGrid@ > Border#BackgroundBorder'
+    styles:
+      - 'Background@PointerOver=#FF384754'
+      - 'Background@Pressed=#FF303030'
+      - 'CornerRadius=0'
+  - target: 'Border#OverflowFlyoutBackgroundBorder'
+    styles:
+      - 'Background=#FF262626'
+      - 'CornerRadius=0'

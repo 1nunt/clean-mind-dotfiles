@@ -1,0 +1,61 @@
+settings
+{
+    priority=1
+    exclude.where=!process.is_explorer
+    showdelay=200
+}
+theme
+{
+    name="modern"
+    dark=true
+    view=view.compact
+    background
+    {
+        color=#262626
+        opacity=100
+        effect=0
+    }
+    border
+    {
+        enabled=true
+        size=1
+        color=#121212
+        opacity=100
+        radius=0
+    }
+    item
+    {
+        opacity=100
+        radius=0
+        text
+        {
+            normal=#bcbcbc
+            normal.disabled=#808080
+            select=#e4e4e4
+        }
+        back
+        {
+            normal=#262626
+            select=#384754
+        }
+    }
+    shadow
+    {
+        enabled=true
+        size=1
+        offset=13
+        opacity=35
+        color=#000000
+    }
+    separator
+    {
+        size=1
+        color=#444444
+        opacity=100
+    }
+    font
+    {
+        name="Consolas"
+        size=10
+    }
+}

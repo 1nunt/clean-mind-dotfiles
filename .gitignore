@@ -1,0 +1,10 @@
+*.log
+*.bak
+*.tmp
+*.exe
+*.dll
+*.lnk
+*.b64
+Before/
+Backups/
+__pycache__/
